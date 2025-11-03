@@ -1,0 +1,56 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "456ff8a9"
+      },
+      "source": [
+        "[GitHub Repository for AAI 614 - Christelle Akkari](https://github.com/cakkari88/AAI614_Akkari.git)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "x = np.array([1, 2, 3, 4, 5])\n",
+        "y = 2 * x + 3\n",
+        "print(\"x:\", x)\n",
+        "print(\"y:\", y)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pcti23IqdUtS",
+        "outputId": "c1a49a68-b704-4981-a391-ffc51e2976f6"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "x: [1 2 3 4 5]\n",
+            "y: [ 5  7  9 11 13]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
